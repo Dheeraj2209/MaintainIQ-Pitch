@@ -3,6 +3,8 @@
 **Predictive maintenance for rotating machines.**
 Know which machine will fail, roughly when, and what to do about it before it stops your line.
 
+Prepared by **Dheeraj Rajanala** and **Aryan Nukala** · Instructor: **Sasirekha GVK**
+
 Source code: **[github.com/Dheeraj2209/MaintainIQ](https://github.com/Dheeraj2209/MaintainIQ)**
 
 ## Demo video (2½ min)
@@ -20,7 +22,9 @@ A real bearing that was run to failure on a test rig is replayed through the liv
 | | |
 |---|---|
 | **Pitch deck** (17 slides) | [PDF](1_Presentation/MaintainIQ_Pitch_Deck.pdf) · [editable PowerPoint](1_Presentation/MaintainIQ_Pitch_Deck.pptx) |
-| **Product document** (detailed) | [PDF](2_Product_Document/MaintainIQ_Product_Document.pdf) |
+| **Results summary** (2 pages): why a 2-hour horizon, how the model works, the results | [PDF](2_Product_Document/MaintainIQ_Results_Summary.pdf) |
+| **How to use the product** (3 pages) | [PDF](2_Product_Document/MaintainIQ_User_Guide.pdf) |
+| **Product document** (detailed, 44 pages) | [PDF](2_Product_Document/MaintainIQ_Product_Document.pdf) |
 | **Demo video** (2½ min) | [MP4](4_Demo_Video/MaintainIQ_Demo.mp4) · [narration script](4_Demo_Video/narration.md) |
 
 ## Results
