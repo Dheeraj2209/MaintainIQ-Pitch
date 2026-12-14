@@ -5,6 +5,14 @@ Know which machine will fail, roughly when, and what to do about it before it st
 
 Source code: **[github.com/Dheeraj2209/MaintainIQ](https://github.com/Dheeraj2209/MaintainIQ)**
 
+## Demo video (2½ min)
+
+[![Watch the MaintainIQ demo](4_Demo_Video/thumbnail.jpg)](4_Demo_Video/MaintainIQ_Demo.mp4)
+
+**[▶ Watch the demo](4_Demo_Video/MaintainIQ_Demo.mp4)** (MP4, 1080p, with narration and captions) · [narration script](4_Demo_Video/narration.md)
+
+A real bearing that was run to failure on a test rig is replayed through the live product at 60× speed. You watch MaintainIQ learn its baseline, forecast its remaining life, raise and explain the alert, page the team, and close the loop with a work order and a health reset.
+
 ![Title slide](3_Images/slide_previews/s01.png)
 
 ## Documents
@@ -13,6 +21,7 @@ Source code: **[github.com/Dheeraj2209/MaintainIQ](https://github.com/Dheeraj220
 |---|---|
 | **Pitch deck** (17 slides) | [PDF](1_Presentation/MaintainIQ_Pitch_Deck.pdf) · [editable PowerPoint](1_Presentation/MaintainIQ_Pitch_Deck.pptx) |
 | **Product document** (detailed) | [PDF](2_Product_Document/MaintainIQ_Product_Document.pdf) |
+| **Demo video** (2½ min) | [MP4](4_Demo_Video/MaintainIQ_Demo.mp4) · [narration script](4_Demo_Video/narration.md) |
 
 ## Results
 
